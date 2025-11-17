@@ -1,0 +1,32 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "title": "React Hooks Guide",
+      "description": "Learn about useState, useEffect, and custom hooks in React",
+      "category": "Work",
+      "createdAt": "2025-01-10T09:30:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Weekend Plans",
+      "description": "Visit the farmer's market and catch a movie",
+      "category": "Personal",
+      "createdAt": "2025-01-09T14:15:00Z"
+    },
+    {
+      "id": "3",
+      "title": "Project Ideas",
+      "description": "Build a weather app, create a todo tracker, develop a note-taking app",
+      "category": "Ideas",
+      "createdAt": "2025-01-08T11:45:00Z"
+    },
+    {
+      "id": "4",
+      "title": "Meeting Notes",
+      "description": "Discussed Q1 goals and team restructuring",
+      "category": "Work",
+      "createdAt": "2025-01-08T16:20:00Z"
+    }
+  ]
+}
